@@ -56,7 +56,7 @@ git switch -c codex/full-autonomous-live-pilot-v1
 
 Some parts cannot be completed by code alone:
 
-- OpenAI API credentials must be loaded from `/Users/naem1023/git/iyuno-ai-engineer-task/.env`.
+- OpenAI API credentials must be loaded from `~/git/iyuno-ai-engineer-task/.env`.
 - OpenRouter keys must not be used.
 - Toss Securities order schema and account access must be verified before any real Toss order.
 - If Toss write access is unavailable, implement the provider-neutral broker interface and keep real-money execution blocked, but still complete LEAN backtest and paper execution.

@@ -7,13 +7,13 @@ Status: archived and superseded. This file is historical context only; it does n
 Use this file for OpenAI SDK configuration:
 
 ```text
-/Users/naem1023/git/iyuno-ai-engineer-task/.env
+~/git/iyuno-ai-engineer-task/.env
 ```
 
 The user originally wrote `iyuno-ai-engienering-task`, but the local directory found on 2026-05-23 is:
 
 ```text
-/Users/naem1023/git/iyuno-ai-engineer-task
+~/git/iyuno-ai-engineer-task
 ```
 
 Do not copy this `.env` into this repository. Do not commit secrets.
@@ -58,7 +58,7 @@ Implementation requirement:
 For local development, support:
 
 ```bash
-LINCEI_OPENAI_ENV_FILE=/Users/naem1023/git/iyuno-ai-engineer-task/.env
+LINCEI_OPENAI_ENV_FILE=~/git/iyuno-ai-engineer-task/.env
 ```
 
 If `LINCEI_OPENAI_ENV_FILE` is unset, default to the same absolute path for local dev. In CI, require explicit env injection.

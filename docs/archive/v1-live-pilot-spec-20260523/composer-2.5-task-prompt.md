@@ -5,7 +5,7 @@ Status: archived and superseded. This prompt is historical context only; it does
 Use this prompt for the implementation agent.
 
 ```text
-You are working in /Users/naem1023/git/lincei-quant-research-engine.
+You are working in ~/git/lincei-quant-research-engine.
 
 Before editing code, read every document in:
 
@@ -25,7 +25,7 @@ git pull --ff-only origin main
 git switch -c codex/full-autonomous-live-pilot-v1
 
 Important environment rule:
-Use OpenAI SDK credentials from /Users/naem1023/git/iyuno-ai-engineer-task/.env.
+Use OpenAI SDK credentials from ~/git/iyuno-ai-engineer-task/.env.
 Use OPENAI_* variables only.
 Never use OPENROUTER_* variables.
 Never copy or commit the .env file.

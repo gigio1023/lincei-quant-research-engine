@@ -6,8 +6,7 @@
   "artifacts": {
     "plan": "plan.md",
     "progress": "progress.md",
-    "result": "result.md",
-    "handoff": "handoff.md"
+    "result": "result.md"
   },
   "tasks": [
     {
